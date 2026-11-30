@@ -1,0 +1,788 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d2b">
+<title>CityStride — Marathon Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+    <div class="wrap">
+        <span>🏁 CITYSTRIDE · CITY MARATHON SERIES</span>
+        <span>ONE CITY. MANY STORIES. ONE FINISH LINE.</span>
+    </div>
+</div>
+
+<header class="nav">
+    <div class="wrap navinner">
+        <a class="brand" href="#home">
+            <span class="brandmark">↗</span>
+            <span>CITYSTRIDE<small>MARATHON SERIES</small></span>
+        </a>
+
+        <nav class="navlinks" id="navlinks">
+            <a href="#races">Race categories</a>
+            <a href="#how">How it works</a>
+            <a href="#routes">Route guides</a>
+            <a href="#lookup">Find registration</a>
+            <a href="#faq">FAQs</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="btn outline" href="#lookup">My registration</a>
+            <a class="btn primary" href="#register">Register now ↗</a>
+            <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+        </div>
+    </div>
+</header>
+
+<main id="home">
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="wrap hero-grid">
+
+        <div>
+            <div class="eyebrow">THE CITY IS YOUR TRACK</div>
+
+            <h1>
+                Find your pace.<br>
+                <em>Own the finish.</em>
+            </h1>
+
+            <p>
+                Join runners from across the city. Choose your distance,
+                complete your registration and get your race bib —
+                all in one simple place.
+            </p>
+
+            <div class="hero-buttons">
+                <a class="btn lime" href="#register">Start registration →</a>
+                <a class="btn outline" href="#routes">Explore race routes</a>
+            </div>
+
+            <div class="hero-note">
+                EVENT DATE: TO BE ANNOUNCED · REGISTRATION DEMO PORTAL
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="track"></div>
+
+            <div class="float-tag tag-one">
+                YOUR RACE. YOUR RECORD.
+            </div>
+
+            <div class="float-tag tag-two">
+                BIB ALLOCATION AUTOMATED
+            </div>
+
+            <div class="bib-card">
+                <div class="bib-top">
+                    <span>CITYSTRIDE / RUNNER PASS</span>
+                    <span>2026</span>
+                </div>
+
+                <div class="bib-no">042</div>
+
+                <div class="bib-name">YOUR NAME HERE</div>
+
+                <div class="bib-foot">
+                    <span>RACE DAY READY</span>
+                    <span>42K · FULL MARATHON</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- STATISTICS -->
+<div class="wrap">
+    <div class="stats">
+        <div class="stat">
+            <strong>4</strong>
+            <span>RACE DISTANCES</span>
+        </div>
+
+        <div class="stat">
+            <strong>1</strong>
+            <span>REGISTRATION PORTAL</span>
+        </div>
+
+        <div class="stat">
+            <strong>Auto</strong>
+            <span>BIB ALLOTMENT</span>
+        </div>
+
+        <div class="stat">
+            <strong>100%</strong>
+            <span>RESPONSIVE FRONTEND</span>
+        </div>
+    </div>
+</div>
+
+<!-- RACE CATEGORIES -->
+<section id="races">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Choose your challenge</div>
+                <h2>Four distances. One big day.</h2>
+            </div>
+
+            <p>
+                Pick the race that matches your goals and experience.
+                Your selected category will be used for your bib allocation.
+            </p>
+        </div>
+
+        <div class="races">
+
+            <article class="race featured">
+                <div class="race-icon">🏆</div>
+                <div class="distance">42K</div>
+                <h3>Full Marathon</h3>
+                <p>For experienced distance runners ready for the ultimate city challenge.</p>
+                <a class="choose" href="#register" data-category="full">Choose 42K →</a>
+            </article>
+
+            <article class="race">
+                <div class="race-icon">⚡</div>
+                <div class="distance">21K</div>
+                <h3>Half Marathon</h3>
+                <p>A demanding and rewarding distance for runners building endurance.</p>
+                <a class="choose" href="#register" data-category="half">Choose 21K →</a>
+            </article>
+
+            <article class="race">
+                <div class="race-icon">👟</div>
+                <div class="distance">10K</div>
+                <h3>10K Run</h3>
+                <p>A great race-day goal for regular runners and active beginners.</p>
+                <a class="choose" href="#register" data-category="10k">Choose 10K →</a>
+            </article>
+
+            <article class="race">
+                <div class="race-icon">🎉</div>
+                <div class="distance">5K</div>
+                <h3>5K Fun Run</h3>
+                <p>Bring friends and family for an energetic, welcoming community run.</p>
+                <a class="choose" href="#register" data-category="5k">Choose 5K →</a>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- REGISTRATION PROCESS -->
+<section class="process" id="how">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Simple from start to stride</div>
+                <h2>Your registration journey</h2>
+            </div>
+
+            <p>
+                Follow these steps to complete your entry and get ready for race day.
+            </p>
+        </div>
+
+        <div class="steps">
+
+            <div class="step">
+                <div class="step-num">01</div>
+                <h3>Choose your race</h3>
+                <p>Select 42K, 21K, 10K or 5K based on your preferred distance.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-num">02</div>
+                <h3>Enter your details</h3>
+                <p>Provide your contact, date of birth and emergency contact information.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-num">03</div>
+                <h3>Health & waiver</h3>
+                <p>Review the medical declaration and agree to the participant waiver.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-num">04</div>
+                <h3>Get your bib</h3>
+                <p>Receive a registration ID and automatically allotted race bib number.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- REGISTRATION FORM -->
+<section id="register">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Participant entry</div>
+                <h2>Save your place at the start line.</h2>
+            </div>
+
+            <p>
+                Fields marked * are required. Please use a valid mobile
+                number so you can retrieve your entry later.
+            </p>
+        </div>
+
+        <div class="register-layout">
+
+            <div class="panel">
+
+                <div class="panel-head">
+                    <h3>Runner registration form</h3>
+                    <span>STEP 1 OF 1 · ENTRY DETAILS</span>
+                </div>
+
+                <form id="registrationForm">
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="fullName">Full name *</label>
+                            <input id="fullName" name="fullName"
+                                   placeholder="As per your ID"
+                                   required maxlength="70">
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email address *</label>
+                            <input id="email" name="email" type="email"
+                                   placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Mobile number *</label>
+                            <input id="phone" name="phone" type="tel"
+                                   inputmode="numeric"
+                                   pattern="[0-9+() -]{8,16}"
+                                   placeholder="+91 98765 43210" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="dob">Date of birth *</label>
+                            <input id="dob" name="dob" type="date" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="gender">Gender</label>
+                            <select id="gender" name="gender">
+                                <option value="">Prefer not to say</option>
+                                <option>Female</option>
+                                <option>Male</option>
+                                <option>Non-binary</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="category">Race category *</label>
+                            <select id="category" name="category" required>
+                                <option value="">Select distance</option>
+                                <option value="full">Full Marathon — 42K</option>
+                                <option value="half">Half Marathon — 21K</option>
+                                <option value="10k">10K Run</option>
+                                <option value="5k">5K Fun Run</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="city">City *</label>
+                            <input id="city" name="city"
+                                   placeholder="Your city" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="pin">PIN / ZIP code</label>
+                            <input id="pin" name="pin"
+                                   inputmode="numeric"
+                                   placeholder="Postal code" maxlength="10">
+                        </div>
+
+                        <div class="field">
+                            <label for="emergencyName">Emergency contact name *</label>
+                            <input id="emergencyName" name="emergencyName"
+                                   placeholder="Contact person" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="emergencyPhone">Emergency contact number *</label>
+                            <input id="emergencyPhone" name="emergencyPhone"
+                                   type="tel"
+                                   pattern="[0-9+() -]{8,16}"
+                                   placeholder="Emergency phone" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="blood">Blood group (optional)</label>
+                            <select id="blood" name="blood">
+                                <option value="">Select if known</option>
+                                <option>A+</option>
+                                <option>A-</option>
+                                <option>B+</option>
+                                <option>B-</option>
+                                <option>AB+</option>
+                                <option>AB-</option>
+                                <option>O+</option>
+                                <option>O-</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="shirt">T-shirt size *</label>
+                            <select id="shirt" name="shirt" required>
+                                <option value="">Select size</option>
+                                <option>XS</option>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>XXL</option>
+                            </select>
+                        </div>
+
+                        <div class="field full">
+                            <label for="medical">Medical / fitness declaration *</label>
+                            <textarea id="medical" name="medical" rows="3"
+                                placeholder="Mention relevant medical conditions, allergies, medication or write 'No known conditions'."
+                                required></textarea>
+                            <small>
+                                This is a participant self-declaration,
+                                not a medical assessment or clearance.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <label class="checkline">
+                        <input type="checkbox" id="fitness" required>
+                        <span>
+                            I confirm that I am voluntarily participating,
+                            have considered my fitness for the selected distance,
+                            and will seek medical advice if unsure. *
+                        </span>
+                    </label>
+
+                    <label class="checkline">
+                        <input type="checkbox" id="waiver" required>
+                        <span>
+                            I understand that running involves physical risks.
+                            I agree to follow event safety instructions and
+                            accept the event's participant waiver. *
+                        </span>
+                    </label>
+
+                    <label class="checkline">
+                        <input type="checkbox" id="privacy" required>
+                        <span>
+                            I confirm these details are accurate and consent
+                            to their use for this demo registration record. *
+                        </span>
+                    </label>
+
+                    <div class="form-actions">
+                        <span class="form-hint">
+                            🔒 Demo only: details are saved in this browser,
+                            not sent to an organiser.
+                        </span>
+
+                        <button class="btn primary" type="submit">
+                            Complete registration ↗
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+            <!-- REGISTRATION INFORMATION -->
+            <aside>
+
+                <div class="side-card">
+                    <div class="kicker">Before you submit</div>
+                    <h3>Race-day essentials</h3>
+                    <p>A few things to keep in mind after completing your entry.</p>
+
+                    <ul class="side-list">
+                        <li><span class="tick">✓</span> Keep your registration ID and bib number safe.</li>
+                        <li><span class="tick">✓</span> Bring a valid ID for participant verification.</li>
+                        <li><span class="tick">✓</span> Follow official bib collection announcements.</li>
+                        <li><span class="tick">✓</span> Timing chip instructions will be shared by organisers.</li>
+                        <li><span class="tick">✓</span> Follow route marshals and medical team guidance.</li>
+                    </ul>
+                </div>
+
+                <div class="notice">
+                    <strong>Important:</strong>
+                    This is a frontend academic/demo application.
+                    It does not process payments, verify medical fitness,
+                    send emails/SMS, or submit data to a real event organiser.
+                </div>
+
+            </aside>
+
+        </div>
+    </div>
+</section>
+
+<!-- ROUTE MAP GUIDES -->
+<section class="process" id="routes">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Know the course</div>
+                <h2>Route guide previews</h2>
+            </div>
+
+            <p>
+                Illustrative route diagrams for interface demonstration.
+                Actual certified routes, start points, cut-off times and
+                aid stations must be published by event organisers.
+            </p>
+        </div>
+
+        <div class="route-grid">
+
+            <div class="route-card">
+                <div class="route-map">
+                    <svg viewBox="0 0 500 190" aria-label="Illustrative full marathon route">
+                        <path d="M0 40H500M0 145H500M90 0V190M390 0V190"
+                              stroke="#d4e1d9" stroke-width="14" fill="none"/>
+                        <path d="M32 142 C80 130 92 35 175 48 S270 150 330 110 S410 20 468 48"
+                              stroke="#ff6b35" stroke-width="6" stroke-linecap="round"
+                              fill="none" stroke-dasharray="10 7"/>
+                        <circle cx="32" cy="142" r="8" fill="#142235"/>
+                        <circle cx="468" cy="48" r="8" fill="#167a57"/>
+                        <g fill="#627b70" font-size="10">
+                            <text x="20" y="165">START</text>
+                            <text x="430" y="28">FINISH</text>
+                        </g>
+                    </svg>
+                </div>
+                <div class="route-info">
+                    <h3>Full Marathon · 42K</h3>
+                    <p>Illustrative long-distance city loop.</p>
+                    <div class="route-meta">
+                        <span class="pill">42 kilometres</span>
+                        <span class="pill">Aid stations: TBA</span>
+                        <span class="pill">Cut-off: TBA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-map">
+                    <svg viewBox="0 0 500 190" aria-label="Illustrative half marathon route">
+                        <path d="M0 45H500M0 145H500M130 0V190M370 0V190"
+                              stroke="#d4e1d9" stroke-width="14" fill="none"/>
+                        <path d="M35 130 C110 30 170 45 220 92 S340 155 465 55"
+                              stroke="#3478c8" stroke-width="6" stroke-linecap="round"
+                              fill="none" stroke-dasharray="10 7"/>
+                        <circle cx="35" cy="130" r="8" fill="#142235"/>
+                        <circle cx="465" cy="55" r="8" fill="#167a57"/>
+                        <g fill="#627b70" font-size="10">
+                            <text x="20" y="155">START</text>
+                            <text x="425" y="35">FINISH</text>
+                        </g>
+                    </svg>
+                </div>
+                <div class="route-info">
+                    <h3>Half Marathon · 21K</h3>
+                    <p>Illustrative mid-distance city course.</p>
+                    <div class="route-meta">
+                        <span class="pill">21 kilometres</span>
+                        <span class="pill">Aid stations: TBA</span>
+                        <span class="pill">Cut-off: TBA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-map">
+                    <svg viewBox="0 0 500 190" aria-label="Illustrative 10 kilometre route">
+                        <path d="M0 40H500M0 145H500M110 0V190M390 0V190"
+                              stroke="#d4e1d9" stroke-width="14" fill="none"/>
+                        <path d="M35 135 C100 135 110 45 190 60 S310 150 365 100 S420 45 465 60"
+                              stroke="#9a7bd1" stroke-width="6" stroke-linecap="round"
+                              fill="none" stroke-dasharray="10 7"/>
+                        <circle cx="35" cy="135" r="8" fill="#142235"/>
+                        <circle cx="465" cy="60" r="8" fill="#167a57"/>
+                        <g fill="#627b70" font-size="10">
+                            <text x="20" y="160">START</text>
+                            <text x="425" y="40">FINISH</text>
+                        </g>
+                    </svg>
+                </div>
+                <div class="route-info">
+                    <h3>10K Run</h3>
+                    <p>Illustrative shorter city route.</p>
+                    <div class="route-meta">
+                        <span class="pill">10 kilometres</span>
+                        <span class="pill">Aid stations: TBA</span>
+                        <span class="pill">Cut-off: TBA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="route-card">
+                <div class="route-map">
+                    <svg viewBox="0 0 500 190" aria-label="Illustrative 5 kilometre route">
+                        <path d="M0 40H500M0 145H500M110 0V190M390 0V190"
+                              stroke="#d4e1d9" stroke-width="14" fill="none"/>
+                        <path d="M35 120 C95 30 165 35 210 95 S310 155 365 95 S420 45 465 60"
+                              stroke="#167a57" stroke-width="6" stroke-linecap="round"
+                              fill="none" stroke-dasharray="10 7"/>
+                        <circle cx="35" cy="120" r="8" fill="#142235"/>
+                        <circle cx="465" cy="60" r="8" fill="#167a57"/>
+                        <g fill="#627b70" font-size="10">
+                            <text x="20" y="145">START</text>
+                            <text x="425" y="40">FINISH</text>
+                        </g>
+                    </svg>
+                </div>
+                <div class="route-info">
+                    <h3>5K Fun Run</h3>
+                    <p>Illustrative community-friendly course.</p>
+                    <div class="route-meta">
+                        <span class="pill">5 kilometres</span>
+                        <span class="pill">Aid stations: TBA</span>
+                        <span class="pill">Cut-off: TBA</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- REGISTRATION LOOKUP -->
+<section id="lookup">
+    <div class="wrap">
+
+        <div class="lookup">
+            <div>
+                <div class="kicker">Runner dashboard</div>
+                <h2>Already registered?</h2>
+                <p>
+                    Enter your registration ID or registered mobile number
+                    to view your saved confirmation and bib details on this device.
+                </p>
+            </div>
+
+            <form class="lookup-form" id="lookupForm">
+                <input id="lookupValue"
+                       placeholder="Registration ID or mobile number" required>
+                <button class="btn lime" type="submit">
+                    Find my entry →
+                </button>
+            </form>
+        </div>
+
+        <div id="lookupResult"></div>
+
+    </div>
+</section>
+
+<!-- ORGANISER DASHBOARD -->
+<section id="admin" class="admin">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Local organiser view</div>
+                <h2>Registration desk</h2>
+            </div>
+
+            <p>
+                Records stored in this browser only. This is a demo
+                organiser dashboard, not a secure production admin system.
+            </p>
+        </div>
+
+        <div class="panel">
+
+            <div class="panel-head">
+                <h3>Participant entries</h3>
+                <span id="recordCount">0 RECORDS</span>
+            </div>
+
+            <div class="admin-tools">
+                <button class="btn dark" id="exportBtn">Export CSV ↓</button>
+                <button class="btn outline" id="refreshBtn">Refresh list</button>
+                <button class="btn outline" id="clearBtn">Clear demo data</button>
+            </div>
+
+            <div class="table-wrap">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Reg. ID</th>
+                            <th>Bib no.</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Mobile</th>
+                            <th>City</th>
+                            <th>Registered</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="adminRows"></tbody>
+                </table>
+
+                <div class="empty" id="adminEmpty">
+                    No registrations stored in this browser yet.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <div class="wrap">
+
+        <div class="section-head">
+            <div>
+                <div class="kicker">Need to know</div>
+                <h2>Frequently asked questions</h2>
+            </div>
+        </div>
+
+        <div class="faq-grid">
+
+            <details class="faq">
+                <summary>How is my bib number generated?</summary>
+                <p>
+                    The frontend assigns a sequential number within each
+                    race category and adds a category prefix. The number
+                    is saved with your registration in this browser.
+                </p>
+            </details>
+
+            <details class="faq">
+                <summary>Does registration guarantee my entry?</summary>
+                <p>
+                    This is a demonstration frontend. A real event must
+                    connect registration to an organiser's backend,
+                    verify eligibility and confirm entry officially.
+                </p>
+            </details>
+
+            <details class="faq">
+                <summary>How will timing chips work?</summary>
+                <p>
+                    In a real event, organisers attach or issue timing
+                    chips linked to the runner's bib. Collection,
+                    activation and return instructions should be
+                    announced before race day.
+                </p>
+            </details>
+
+            <details class="faq">
+                <summary>Where can I collect my bib?</summary>
+                <p>
+                    The organiser should publish the bib collection venue,
+                    dates, required ID and collection hours. Those details
+                    are marked TBA in this demo.
+                </p>
+            </details>
+
+            <details class="faq">
+                <summary>Can I edit my registration?</summary>
+                <p>
+                    This demo does not include editing after submission.
+                    A production system should provide authenticated
+                    profile access and an organiser-approved change process.
+                </p>
+            </details>
+
+            <details class="faq">
+                <summary>Is my medical declaration verified?</summary>
+                <p>
+                    No. The form stores your self-declaration only.
+                    It does not assess your health or provide medical clearance.
+                </p>
+            </details>
+
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <div class="wrap footer-row">
+
+        <div>
+            <div class="brand">
+                <span class="brandmark">↗</span>
+                <span>CITYSTRIDE<small>MARATHON SERIES</small></span>
+            </div>
+            <p>Run together. Finish stronger.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#races">Distances</a>
+            <a href="#register">Register</a>
+            <a href="#routes">Routes</a>
+            <a href="#faq">Help</a>
+            <a href="#admin" id="adminLink">Organiser view</a>
+        </div>
+
+        <p>© 2026 CityStride Demo Project</p>
+
+    </div>
+</footer>
+
+<!-- SUCCESS CONFIRMATION POPUP -->
+<div class="modal-backdrop" id="successModal">
+    <div class="modal">
+
+        <div class="success-icon">✓</div>
+
+        <h2>You're on the start list!</h2>
+
+        <p>
+            Your demo registration has been saved in this browser.
+            Keep the details below for lookup.
+        </p>
+
+        <div class="ticket" id="ticketContent"></div>
+
+        <div style="display:flex;gap:9px;flex-wrap:wrap">
+            <button class="btn primary" id="printBtn">
+                Print confirmation
+            </button>
+
+            <button class="btn outline" id="closeModal">
+                Close
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
